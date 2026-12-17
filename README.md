@@ -1,6 +1,6 @@
 # 项目里程碑逻辑图（Project Milestone）
 
-> **v1.0.0 · 轻量化离线工程进度里程碑可视化与汇报桌面工具**
+> **v1.0.1 · 轻量化离线工程进度里程碑可视化与汇报桌面工具**
 
 一款专为工程项目进度管理与 PPT 汇报打造的**单文件、完全离线** Windows 桌面工具（仅约 **5 MB**，绿色免安装）。支持项目关键里程碑策划、计划（P）/ 实际（A）双日期跟踪、跨泳道逻辑关系梳理，并可一键生成透明底 3x 超清图片或 PowerPoint 无损矢量图，高效支撑项目日报、周报、月报与专题汇报。
 
@@ -10,7 +10,7 @@
 
 前往右侧 **[Releases](https://github.com/shc37259336-lang/Projectmilestone-release/releases/latest)** 下载最新版本：
 
-1. 下载 `Project Milestone.exe`（或 `ProjectMilestone_v1.0.0.zip` 解压后运行）。
+1. 下载 `Project Milestone.exe`（或 `ProjectMilestone_v1.0.1.zip` 解压后运行）。
 2. 放入任意可读写文件夹（避免 `C:\Program Files`），**双击即可启动**，无需安装任何运行环境、无需联网。
 3. 所有项目与模板数据自动保存在同级 `data\app.db` 数据库中，拷贝 `data` 文件夹即可备份或迁移。
 
@@ -39,7 +39,7 @@
 
 ## 版本与更新
 
-- 当前发布版本：**v1.0.0**
+- 当前发布版本：**v1.0.1**
 - 点击软件左上角图标 → **「检查更新」** 即可随时联网检查 GitHub Releases 新版本。
 
 ---
