@@ -1,6 +1,6 @@
 # 项目里程碑逻辑图（Project Milestone）
 
-> **v1.0.3 · 轻量化离线工程进度里程碑可视化与汇报桌面工具**
+> **v1.0.4 · 轻量化离线工程进度里程碑可视化与汇报桌面工具（Windows + macOS M 系列双平台）**
 
 一款专为工程项目进度管理与 PPT 汇报打造的**单文件、完全离线** Windows 桌面工具（仅约 **5 MB**，绿色免安装）。支持项目关键里程碑策划、计划（P）/ 实际（A）双日期跟踪、跨泳道逻辑关系梳理，并可一键生成透明底 3x 超清图片或 PowerPoint 无损矢量图，高效支撑项目日报、周报、月报与专题汇报。
 
@@ -8,11 +8,20 @@
 
 ## 下载与快速使用
 
-前往右侧 **[Releases](https://github.com/shc37259336-lang/Projectmilestone-release/releases/latest)** 下载最新版本：
+前往右侧 **[Releases](https://github.com/shc37259336-lang/Projectmilestone-release/releases/latest)** 下载对应系统的最新版本：
 
-1. 下载 `Project Milestone.exe`（或 `ProjectMilestone_v1.0.3.zip` 解压后运行）。
+### Windows 版（单文件绿色免安装，约 5 MB）
+1. 下载 `Project.Milestone.exe`（或 `ProjectMilestone_vX.Y.Z_win.zip` 解压后运行）。
 2. 放入任意可读写文件夹（避免 `C:\Program Files`），**双击即可启动**，无需安装任何运行环境、无需联网。
-3. 所有项目与模板数据自动保存在同级 `data\app.db` 数据库中，拷贝 `data` 文件夹即可备份或迁移。
+3. 所有项目数据库与常用词库自动保存在同级 `data\` 目录中（`app.db` 与 `milestone_presets.json`）。
+
+### macOS 版（Apple Silicon M1/M2/M3/M4 原生，约 6~8 MB）
+1. 下载 `Project.Milestone_vX.Y.Z_mac_arm64.dmg`，打开后将 `Project Milestone.app` 拖入「应用程序」。
+2. 首次打开若 macOS 提示“无法验证开发者”或“已损坏”，打开终端执行一次以下命令即可永久正常使用：
+   ```bash
+   xattr -cr "/Applications/Project Milestone.app"
+   ```
+3. macOS 版的数据文件保存在 `~/Library/Application Support/ProjectMilestone/`，与 Windows 版 `data\` 里的 `app.db` 及 `milestone_presets.json` **100% 互通**。
 
 ---
 
@@ -39,7 +48,7 @@
 
 ## 版本与更新
 
-- 当前发布版本：**v1.0.3**
+- 当前发布版本：**v1.0.4**
 - 点击软件左上角图标 → **「检查更新」** 即可随时联网检查 GitHub Releases 新版本。
 
 ---
